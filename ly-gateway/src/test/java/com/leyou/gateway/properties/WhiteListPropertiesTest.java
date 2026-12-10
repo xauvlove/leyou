@@ -20,4 +20,10 @@ public class WhiteListPropertiesTest {
         System.out.println(whiteListProperties.getAllowPaths());
     }
 
+    @Test
+    public void testAllowPathsNotEmpty() {
+        assertNotNull(whiteListProperties.getAllowPaths());
+        assertFalse(whiteListProperties.getAllowPaths().isEmpty());
+    }
+
 }
