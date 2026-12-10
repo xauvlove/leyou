@@ -26,4 +26,9 @@ public class WhiteListPropertiesTest {
         assertFalse(whiteListProperties.getAllowPaths().isEmpty());
     }
 
+    @Test
+    public void testAllowPathsContainsAuth() {
+        assertTrue(whiteListProperties.getAllowPaths().contains("/api/auth"));
+    }
+
 }
